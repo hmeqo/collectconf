@@ -1,0 +1,15 @@
+[package]
+name = "collectconf"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Print config file paths from directories"
+
+[dependencies]
+
+[profile.release]
+panic = "abort"
+lto = true
+opt-level = 3
+codegen-units = 1
+strip = true
